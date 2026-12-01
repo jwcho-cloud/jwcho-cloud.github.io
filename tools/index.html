@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<title>IR Materials Explorer · Jin-Woo Cho</title>
+<title>IR Materials Explorer: Infrared-Transparent Materials for Optical Designers · Jin-Woo Cho</title>
 <style>
 :root{
   --ink:#1c1b19; --ink2:#55524c; --ink3:#8a867e; --line:#e4e0d8; --paper:#faf8f4; --card:#ffffff;
@@ -140,6 +140,8 @@ footer{padding:0 28px 30px;color:var(--ink3);font-size:11.5px;max-width:980px}
 .site-mobile-nav a.sub{font-size:12px;padding-left:11px;border-left:1px solid #F4821E}
 .site-mobile-nav .site-profile{margin:6px 0 0;padding-top:11px;border-top:1px solid #e5e5e5}
 .site-mobile-nav .site-profile a{color:#F4821E;font-size:13px}
+/* Tagline under the tool title */
+.site-main header.top .site-tagline{margin:-2px 0 8px;font-size:13.5px;font-weight:600;letter-spacing:.01em;color:var(--accent)}
 /* Give the two charts full width until there is room for both beside the sidebar */
 @media (max-width:1500px){.site-main .charts{grid-template-columns:1fr}}
 @media (max-width:820px){.site-shell{grid-template-columns:1fr}.site-sidebar{display:none}.site-mobile-header{display:flex}}
@@ -187,6 +189,7 @@ footer{padding:0 28px 30px;color:var(--ink3);font-size:11.5px;max-width:980px}
 <!-- ===== IR Materials Explorer (author's final version, unchanged) ===== -->
 <header class="top">
   <h1>IR Materials Explorer</h1>
+  <p class="site-tagline">Infrared-transparent materials for optical designers</p><!-- site edit: tagline (approved by the author) -->
   <p class="lede">Compare the refractive index <i>n</i>, extinction coefficient <i>κ</i>, and absorption coefficient <i>α</i> of infrared coating and window materials, and see where each one is transparent for a chosen absorption threshold.</p>
   <p class="cite">A detailed discussion of these materials is given in J.-W. Cho, T. Kumar, H. Mei, R. Hamid, and M. A. Kats, “Material selection for mid-infrared thin-film coatings and windows,” <a href="https://arxiv.org/abs/2605.29079" target="_blank" rel="noopener">arXiv:2605.29079</a> (2026). The thin-film criterion in the paper is α &lt; 10 cm⁻¹ (Fig. 1) and the window criterion is α &lt; 1 cm⁻¹ (Fig. 2).</p>
   <p class="wall">If you do optical design at infrared wavelengths, we recommend that you print out the figures and stick them on your wall. <span class="wall-dl">Wall chart for the current threshold (600 dpi): <button id="poster-pdf" class="btn" type="button" title="One page with the transparent range and refractive index of every selected material, for the current threshold and wavelength range">PDF ⭳</button><button id="poster-png" class="btn" type="button" title="The same page as a 600-dpi PNG image">PNG ⭳</button></span></p>
