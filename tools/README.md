@@ -17,13 +17,14 @@ The tool is a single self-contained HTML file: data, styles and code are all inl
 
 ### What the website adds around the tool
 
-`index.html` = the authors' final `IR_Materials_Explorer.html` + a site shell. Between the markers `IR Materials Explorer (author's final version, unchanged)` and `end of IR Materials Explorer`, the tool's markup, its `<style>` block and its `<script>` are byte-for-byte the authors' file. The site adds only:
+`index.html` = the authors' final `IR_Materials_Explorer.html` + a site shell. Between the markers `IR Materials Explorer (author's final version, unchanged)` and `end of IR Materials Explorer`, the tool's markup, its `<style>` block and its `<script>` are byte-for-byte the authors' file, except for one line: the tagline below the title (item 4). The site adds only:
 
 1. In `<head>`: the Google Analytics 4 tag (`G-VYWPE2W68X`), the Inter font link, the page title suffix " · Jin-Woo Cho", and a second `<style>` block whose rules are all scoped to `site-*` classes.
 2. Around the tool: the homepage sidebar (desktop) or the mobile header and menu (≤ 820 px), with navigation back to the homepage.
 3. Two layout overrides from the site stylesheet, which do not change the tool's code:
    - ≤ 1500 px wide: the two charts are stacked, because the sidebar takes 220 px.
    - ≤ 820 px wide: the wall-chart download line may wrap. In the tool it is `nowrap`, which made it 31 px wider than a 390 px phone screen.
+4. A tagline under the tool title, "Infrared-transparent materials for optical designers", added at the author's request (marked `site edit` in the HTML). The page title now carries the same tagline.
 
 To update the tool, replace everything between the two markers (plus the tool's `<style>` and `<script>` blocks) with the new file's contents, and keep the site additions.
 
@@ -60,6 +61,10 @@ To update the tool, replace everything between the two markers (plus the tool's 
 - **Footer notice:** "This tool is provided as a supplementary resource to our publication. Any modified version must be clearly identified as such and must not be represented as the original version released by the authors."
 
 ## Change log
+
+### 2026-12-01: tagline
+
+- Added the tagline "Infrared-transparent materials for optical designers" under the title and to the page title, so the page states the tool's purpose. The homepage News item now uses the same tool name.
 
 ### 2026-12-01: authors' final version
 
